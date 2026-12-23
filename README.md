@@ -1,3 +1,25 @@
+# Vehicle detection
+
+[Interactive case study](https://daksh1511.github.io/Vehicle-Detection/) · [Request details by email](mailto:dakshmprajapati@utexas.edu?subject=Request%20for%20details%20%E2%80%93%20Vehicle%20detection)
+
+## Which detector handles changing weather?
+
+At IIT Goa, our two-person team compared three detector variants under four image preparation strategies. The highest F1 came with a speed trade-off.
+
+**97.45%** reported F1 for YOLOv5 with SE attention and seasonal augmentation.
+
+We compared YOLOv5, YOLOv8 and YOLOv5 with squeeze-and-excitation attention. The seasonal transformations simulated rain, winter, fog and night. A separate experiment changed the crop around objects.
+
+Daksh Prajapati and Abhishek Gill worked under Dr. Shitala Prasad. These are the team’s reported results. I cross-checked the 12 comparisons against both the report and slides. The earlier GitHub code predates the final study.
+
+## Interpretation
+
+In the seasonal comparison, attention increased F1 by 0.52 percentage points over plain YOLOv5. It did not win every setting. The team recorded 34.97 versus 41.67 frames per second. Timing depends on hardware. The public repository does not reproduce the full study.
+
+## Earlier implementation
+
+The code below follows [the upstream vehicle detection project](https://github.com/maryamboneh/vehicle-detection). This older code and its checkpoint are distinct from the later team comparisons above. The detailed report is available for discussion by email.
+
 # Vehicle Detection
 > Vehicle Detection Using Deep Learning and YOLO Algorithm.
 
